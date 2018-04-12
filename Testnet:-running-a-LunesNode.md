@@ -1,7 +1,7 @@
 # Testnet: running a LunesNode
 
 This is a guide for developers who want to run tests in our development environment.
-Any problems found you can create a new issue [https://github.com/Lunes-platform/LunesNode/issues](here)
+Any problems found you can create a new issue [here](https://github.com/Lunes-platform/LunesNode/issues)
 
 ## Requirements
 

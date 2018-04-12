@@ -7,8 +7,8 @@ Any problems found you can create a new issue [here](https://github.com/Lunes-pl
 
 For to compile the project, you'll need to install:
 
-* Java 8 (openjdk8 or oracle), how to install [here](https://www.java.com/en/download/help/download_options.xml)
-* SBT (Scala Building Tool), how to install [here](https://www.scala-sbt.org/1.0/docs/Setup.html)
+* Java 8 (openjdk8 or oracle), how to install [here](https://www.java.com/en/download/help/download_options.xml){:target="_blank"}
+* SBT (Scala Building Tool), how to install [here](https://www.scala-sbt.org/1.0/docs/Setup.html){:target="_blank"}
 * GIT for clone the project
 
 ## Download and updates

@@ -69,7 +69,7 @@ To stop, press CTRL+C
 
 ## Web API
 
-While running a LunesNode, access the web api via your local address, port 5555:
+While running a LunesNode, access the web api by your local address, port 5555:
 ```
    http://127.0.0.1:5555
 ```

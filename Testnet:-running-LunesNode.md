@@ -60,7 +60,7 @@ Write the seed and edit the lunes.conf file in the section _**Wallet Settings**_
 
 ### Run the LunesNode
 
-Use sbt for compile and run the project, type the path of the file lunes.conf:
+Use sbt to run the project and type the path of the file lunes.conf:
 
 ```
 sbt "run lunes.conf"
@@ -69,7 +69,10 @@ To stop, press CTRL+C
 
 ## Web API
 
-After run a LunesNode, access the web api via your local address, port 5555:
+While running a LunesNode, access the web api via your local address, port 5555:
 ```
    http://127.0.0.1:5555
 ```
+
+##
+

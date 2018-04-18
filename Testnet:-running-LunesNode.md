@@ -35,14 +35,14 @@ In the root of the project, there is a lunes.conf file, you can edit it with any
 LunesNode needs a wallet for the minning process, at the first run a new wallet will be created:
 
 ```
-2018-04-12 12:04:59,096 INFO  [main] io.lunes.LunesNode$ - Starting...
-2018-04-12 12:05:00,739 INFO  [main] kamon.Kamon$Instance - Initializing Kamon...
-2018-04-12 12:05:02,070 INFO  [ctor.default-dispatcher-3] a.event.slf4j.Slf4jLogger - Slf4jLogger started
-2018-04-12 12:05:02,633 INFO  [ctor.default-dispatcher-2] a.event.slf4j.Slf4jLogger - Slf4jLogger started
-2018-04-12 12:05:02,668 INFO  [main] io.lunes.LunesNode$ - Lunes v0.0.X Blockchain Id: 0
-2018-04-12 12:05:23,231 INFO  [main] s.wallet.Wallet$WalletImpl - Your randomly generated seed is XXXXXXXXXXXXXXXXXXXX
-2018-04-12 12:05:24,521 INFO  [main] s.wallet.Wallet$WalletImpl - Added account #1
-2018-04-12 12:05:25,489 INFO  [main] io.lunes.LunesNode - ATTENTION: edit the config file and add your seed in wallet section.
+ INFO  [main] io.lunes.LunesNode$ - Starting...
+ INFO  [main] kamon.Kamon$Instance - Initializing Kamon...
+ INFO  [ctor.default-dispatcher-3] a.event.slf4j.Slf4jLogger - Slf4jLogger started
+ INFO  [ctor.default-dispatcher-2] a.event.slf4j.Slf4jLogger - Slf4jLogger started
+ INFO  [main] io.lunes.LunesNode$ - Lunes v0.0.X Blockchain Id: 0
+ INFO  [main] s.wallet.Wallet$WalletImpl - Your randomly generated seed is XXXXXXXXXXXXXXXXXXXX
+ INFO  [main] s.wallet.Wallet$WalletImpl - Added account #1
+ INFO  [main] io.lunes.LunesNode - ATTENTION: edit the config file and add your seed in wallet section.
 ```
 
 Write the seed and edit the lunes.conf file in the section _**Wallet Settings**_ :

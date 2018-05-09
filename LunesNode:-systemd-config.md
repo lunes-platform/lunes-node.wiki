@@ -1,12 +1,11 @@
 * About systemd commands look [here](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units).
 * vim /etc/systemd/system/lunesnode.service 
-
-  [Unit]
+>   [Unit]
   Description=Lunes Node Blockchain
   After=network.target
   [Service]
   WorkingDirectory=/home/lunesnode/
-  ExecStart=/usr/bin/java -jar /home/lunesnode/git/LunesNode/target/LunesNode-all*.jar /home/lunesnode/git/lunes.conf
+  ExecStart=/usr/bin/java -jar /home/lunesnode/LunesNode/target/LunesNode-all*.jar /home/lunesnode/LunesNode/lunes.conf
   LimitNOFILE=4096
   Type=simple
   User=lunesnode

@@ -50,7 +50,14 @@ LunesNode needs a wallet for the minning process, at the first run a new wallet 
  INFO  [main] io.lunes.LunesNode - ATTENTION: edit the config file and add your seed in wallet section.
 ```
 
-Write the seed Base58 string relative to your seeds. If don't have seeds generate one on the [Wallet Project](https://github.com/Lunes-platform/WalletGenerator) and edit the lunes.conf file in the section _**Wallet Settings**_ :
+Write the seed Base58 string relative to your seeds. If don't have seeds generate one with the assistance of the [Wallet Project](https://github.com/Lunes-platform/WalletGenerator). Download the [latest release](https://github.com/Lunes-platform/WalletGenerator/releases/download/0.0.1/walletgenerator.jar) and run the following command:
+ and edit the lunes.conf file in the section _**Wallet Settings**_ :
+
+```
+java -jar walletgenerator.jar
+```
+
+After getting your seeds on the screen given by the Wallet, edit the lunes.conf file in the section _**Wallet Settings**_ :
 
 ```
   # Wallet settings

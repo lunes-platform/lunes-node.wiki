@@ -20,6 +20,11 @@ Clone the repository using git:
 git clone https://github.com/Lunes-platform/LunesNode.git
 ```
 
+Checkout to the **test** branch:
+```
+git test
+```
+
 Get updates with the command:
 
 ```

@@ -33,7 +33,7 @@ git pull
 
 ## Config and run
 
-In the root of the project, there is a lunes.conf file, you can edit it with any text editor. The actual config is for testnet only.
+In the install_node project, there is an example for a [**lunes.conf** file](https://github.com/Lunes-platform/install_node/blob/master/resources/lunes-testnet.conf), you can edit it with any text editor. This config is for testnet only.
 
 ### Seed
 
@@ -50,7 +50,7 @@ LunesNode needs a wallet for the minning process, at the first run a new wallet 
  INFO  [main] io.lunes.LunesNode - ATTENTION: edit the config file and add your seed in wallet section.
 ```
 
-Write the seed and edit the lunes.conf file in the section _**Wallet Settings**_ :
+Write the seed Base58 string relative to your seeds. If don't have seeds generate one on the [Wallet Project](https://github.com/Lunes-platform/WalletGenerator) and edit the lunes.conf file in the section _**Wallet Settings**_ :
 
 ```
   # Wallet settings

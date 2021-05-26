@@ -1,18 +1,18 @@
-Download the LunesNode version 0.1.2 jar package for [Tag 0.1.2](https://github.com/Lunes-platform/LunesNode/releases).
+## Download the LunesNode version 0.1.2 jar package for [Tag 0.1.2](https://github.com/Lunes-platform/LunesNode/releases).
 
-Open a terminal to your server and copy the downloaded jar to your home folder. Rename it to `lunesnode-latest.jar`
+## Open a terminal to your server and copy the downloaded jar to your home folder. Rename it to `lunesnode-latest.jar`
 
-Stop current Lunes service by typing `sudo service lunesnode stop`.
+## Stop current Lunes service by typing `sudo service lunesnode stop`.
 
-Rename the current lunesnode jar by typing `sudo mv /opt/lunesnode/lunesnode-latest.jar /opt/lunesnode/lunesnode-0.0.7.jar`.
+## Rename the current lunesnode jar by typing `sudo mv /opt/lunesnode/lunesnode-latest.jar /opt/lunesnode/lunesnode-0.0.7.jar`.
 
-Move the downloaded jar by typing `sudo mv lunesnode-latest.jar /opt/lunesnode`.
+## Move the downloaded jar by typing `sudo mv lunesnode-latest.jar /opt/lunesnode`.
 
-Edit your lunes.conf configuration file by typing `sudo nano /etc/lunesnode/lunes.conf`.
+## Edit your lunes.conf configuration file by typing `sudo nano /etc/lunesnode/lunes.conf`.
 
-Search for the line containing the config `known-peers`. The line contains a sequence of IP addresses followed by port 7770. **Before the actual updating period, the new IP addressed will be released for public update**.
+## Search for the line containing the config `known-peers`. The line contains a sequence of IP addresses followed by port 7770. **Before the actual updating period, the new IP addressed will be released for public update**.
 
-After updating the IP addressed, type Ctrl-X to exit the editor. You will be prompted to save the file. Type Y for Yes. And Enter on the filename confirmation.
+## After updating the IP addressed, type Ctrl-X to exit the editor. You will be prompted to save the file. Type Y for Yes. And Enter on the filename confirmation.
 
 Start the lunesnode service by typing `sudo service lunesnode start`.
 

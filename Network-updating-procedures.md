@@ -2,7 +2,7 @@
 
 2. Open a terminal to your server and copy the downloaded jar to your home folder. Rename it to `lunesnode-latest.jar`
 
-3. Stop current Lunes service by typing `sudo service stop lunesnode`.
+3. Stop current Lunes service by typing `sudo service lunesnode BlockchainUpdaterImpl`.
 
 4. Rename the current lunesnode jar by typing `sudo mv /opt/lunesnode/lunesnode-latest.jar /opt/lunesnode/lunesnode-0.0.7.jar`.
 
@@ -14,6 +14,6 @@
 
 8. After updating the IP addressed, type Ctrl-X to exit the editor. You will be prompted to save the file. Type Y for Yes. And Enter on the filename confirmation.
 
-9. Start the lunesnode service by typing `sudo service start lunesnode`.
+9. Start the lunesnode service by typing `sudo service lunesnode start`.
 
-10. Check the server status by typing `sudo service status lunesnode`.
+10. Check the server status by typing `sudo service lunesnode status`.
